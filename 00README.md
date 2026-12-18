@@ -1,2 +1,2 @@
-# 00ml-roadmap
+# ml-roadmap
 My machine learning journey
